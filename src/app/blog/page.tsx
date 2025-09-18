@@ -493,10 +493,10 @@ export default function BlogPage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
-              className="mt-20 bg-gradient-to-r from-purple-600 to-pink-600 rounded-3xl p-12 text-center text-white shadow-2xl"
+              className="mt-20 bg-gradient-to-r from-white/10 via-purple-600/20 to-white/10 backdrop-blur-lg border border-white/30 rounded-3xl p-12 text-center shadow-2xl"
             >
               <motion.h2 
-                className="text-4xl font-bold mb-6"
+                className="text-4xl font-bold mb-6 bg-gradient-to-r from-purple-600 to-purple-800 bg-clip-text text-transparent"
                 animate={{
                   scale: [1, 1.05, 1]
                 }}
@@ -507,7 +507,7 @@ export default function BlogPage() {
               >
                 Stay Updated! 📬
               </motion.h2>
-              <p className="text-xl mb-8 max-w-2xl mx-auto opacity-90">
+              <p className="text-xl mb-8 max-w-2xl mx-auto text-gray-700">
                 Get the latest event planning tips, industry insights, and exclusive content delivered straight to your inbox.
               </p>
               <motion.div 
@@ -517,12 +517,12 @@ export default function BlogPage() {
                 <input
                   type="email"
                   placeholder="Enter your email"
-                  className="flex-1 px-6 py-4 rounded-2xl text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-white/50"
+                  className="flex-1 px-6 py-4 rounded-2xl text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-purple-500/50 backdrop-blur-sm bg-white/80 border border-white/30"
                 />
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                  className="bg-white text-purple-600 font-bold py-4 px-8 rounded-2xl hover:bg-gray-100 transition-colors duration-300"
+                  className="bg-gradient-to-r from-purple-600 to-purple-700 text-white font-bold py-4 px-8 rounded-2xl hover:from-purple-700 hover:to-purple-800 transition-all duration-300 shadow-lg"
                 >
                   Subscribe ✨
                 </motion.button>

@@ -512,47 +512,266 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Map Section */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white/30 backdrop-blur-sm">
-        <div className="max-w-7xl mx-auto">
+      {/* Enhanced Map & Location Section */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-slate-50 via-white to-blue-50 relative overflow-hidden">
+        {/* Animated Background Elements */}
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <motion.div
+            animate={{ 
+              rotate: 360,
+              scale: [1, 1.1, 1],
+            }}
+            transition={{ 
+              duration: 30, 
+              repeat: Infinity, 
+              ease: "linear" 
+            }}
+            className="absolute -top-32 -right-32 w-64 h-64 bg-gradient-to-br from-violet-200/20 to-blue-300/20 rounded-full blur-3xl"
+          />
+          <motion.div
+            animate={{ 
+              rotate: -360,
+              y: [0, -20, 0],
+            }}
+            transition={{ 
+              duration: 25, 
+              repeat: Infinity, 
+              ease: "easeInOut" 
+            }}
+            className="absolute -bottom-20 -left-20 w-80 h-80 bg-gradient-to-br from-blue-200/15 to-indigo-300/15 rounded-full blur-2xl"
+          />
+        </div>
+
+        <div className="max-w-7xl mx-auto relative z-10">
+          {/* Section Header */}
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="text-center mb-12"
+            className="text-center mb-16"
           >
-            <h3 className="text-4xl md:text-5xl font-bold mb-6">
-              <span className="bg-gradient-to-r from-violet-600 to-indigo-600 bg-clip-text text-transparent">
+            <motion.div
+              initial={{ scale: 0.8, opacity: 0 }}
+              whileInView={{ scale: 1, opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="inline-flex items-center gap-2 bg-gradient-to-r from-violet-100 to-blue-100 px-6 py-3 rounded-full mb-6 border border-violet-200/50"
+            >
+              <span className="text-2xl">📍</span>
+              <span className="text-base font-semibold text-violet-700">Visit Our Creative Hub</span>
+            </motion.div>
+            
+            <h3 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+              <span className="bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent">
                 Find Us Here
               </span>
             </h3>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Located in the heart of the creative district, we&apos;re easy to find and always ready to welcome you.
+            
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              Located in the heart of the creative district, we&apos;re easy to find and always ready to welcome you with open arms.
             </p>
           </motion.div>
 
+          {/* Main Content Grid - Parallel Layout */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+            {/* Left Side - Location Info Cards */}
+            <motion.div
+              initial={{ opacity: 0, x: -50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+              className="space-y-6"
+            >
+              {[
+                {
+                  icon: "🏢",
+                  title: "Our Address",
+                  subtitle: "EventSolutions Nepal",
+                  content: "Creative District, Kathmandu\nNepal - 44600",
+                  color: "from-blue-500 to-cyan-500",
+                  bgColor: "from-blue-50 to-cyan-50"
+                },
+                {
+                  icon: "🕒",
+                  title: "Business Hours",
+                  subtitle: "Always Available",
+                  content: "Mon-Fri: 9:00 AM - 8:00 PM\nSat-Sun: 10:00 AM - 6:00 PM\nEmergency: 24/7 Support",
+                  color: "from-violet-500 to-purple-500",
+                  bgColor: "from-violet-50 to-purple-50"
+                },
+                {
+                  icon: "🚗",
+                  title: "Getting Here",
+                  subtitle: "Easy Access",
+                  content: "Free Parking Available\nNear Bus Stop & Metro\nUber/Taxi Friendly Zone",
+                  color: "from-emerald-500 to-teal-500",
+                  bgColor: "from-emerald-50 to-teal-50"
+                }
+              ].map((item, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: 0.4 + index * 0.1 }}
+                  whileHover={{ 
+                    scale: 1.02,
+                    boxShadow: "0 20px 40px -12px rgba(0,0,0,0.1)"
+                  }}
+                  className={`bg-gradient-to-br ${item.bgColor} rounded-2xl p-6 shadow-lg border border-white/70 backdrop-blur-sm hover:shadow-xl transition-all duration-300`}
+                >
+                  <div className="flex items-start space-x-4">
+                    <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${item.color} flex items-center justify-center text-white text-2xl shadow-lg shrink-0`}>
+                      {item.icon}
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <h4 className="text-lg font-bold text-gray-900 mb-1">{item.title}</h4>
+                      <p className="text-base font-medium text-gray-600 mb-2">{item.subtitle}</p>
+                      <p className="text-base text-gray-700 whitespace-pre-line leading-relaxed">{item.content}</p>
+                    </div>
+                  </div>
+                </motion.div>
+              ))}
+
+              {/* Quick Action Buttons */}
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.8 }}
+                className="grid grid-cols-2 gap-4"
+              >
+                <motion.button
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="bg-gradient-to-r from-violet-600 to-purple-600 text-white px-6 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2"
+                >
+                  <span className="text-lg">📱</span>
+                  <span className="text-base">Call Now</span>
+                </motion.button>
+                
+                <motion.button
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2"
+                >
+                  <span className="text-lg">🧭</span>
+                  <span className="text-base">Get Directions</span>
+                </motion.button>
+              </motion.div>
+            </motion.div>
+
+            {/* Right Side - Enhanced Map Container */}
+            <motion.div
+              initial={{ opacity: 0, x: 50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className="h-full"
+            >
+              <div className="bg-white/90 backdrop-blur-sm rounded-3xl p-4 shadow-2xl border border-white/70 overflow-hidden h-full flex flex-col">
+                <div className="relative rounded-2xl overflow-hidden shadow-xl group flex-1">
+                  {/* Map Header */}
+                  <div className="absolute top-0 left-0 right-0 z-10 bg-gradient-to-r from-violet-600/95 to-indigo-600/95 backdrop-blur-sm p-4">
+                    <div className="flex items-center justify-between text-white">
+                      <div className="flex items-center gap-3">
+                        <div className="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center">
+                          <span className="text-lg">📍</span>
+                        </div>
+                        <div>
+                          <h4 className="font-bold text-base">EventSolutions Nepal</h4>
+                          <p className="text-base text-white/90">Creative District, Kathmandu</p>
+                        </div>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <div className="px-3 py-1 bg-white/20 rounded-full">
+                          <span className="text-base font-medium">📍 We&apos;re Here</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Interactive Map */}
+                  <iframe
+                    title="EventSolutions Nepal Location"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.1494097847377!2d85.31486931506217!3d27.717245882797896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb190a29d96461%3A0x393a8c28085b6c1c!2sKathmandu%2044600%2C%20Nepal!5e0!3m2!1sen!2sus!4v1643723200000!5m2!1sen!2sus"
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0, minHeight: '600px' }}
+                    allowFullScreen={true}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="w-full h-full transition-all duration-300 group-hover:scale-105"
+                  />
+
+                  {/* Map Overlay Effects */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-violet-900/10 via-transparent to-transparent pointer-events-none" />
+                  
+                  {/* Floating Action Button */}
+                  <motion.button
+                    initial={{ scale: 0 }}
+                    whileInView={{ scale: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 1, type: "spring" }}
+                    whileHover={{ scale: 1.1 }}
+                    whileTap={{ scale: 0.9 }}
+                    className="absolute bottom-6 right-6 bg-gradient-to-r from-violet-600 to-purple-600 text-white p-4 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300"
+                  >
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </motion.button>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Additional Location Features */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            whileInView={{ opacity: 1, scale: 1 }}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-2xl border border-white/50 overflow-hidden"
+            transition={{ duration: 0.8, delay: 0.6 }}
+            className="grid grid-cols-1 md:grid-cols-3 gap-6"
           >
-            <div className="relative rounded-2xl overflow-hidden shadow-lg">
-              <iframe
-                title="Our Location"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537363155047!3d-37.81720974202198!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad65d43f1f8e7fb%3A0x5045675218ce6e0!2s123%20Main%20St%2C%20Melbourne%20VIC%203000%2C%20Australia!5e0!3m2!1sen!2sus!4v1633072800000!5m2!1sen!2sus"
-                width="100%"
-                height="400"
-                style={{ border: 0 }}
-                allowFullScreen={true}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="w-full h-full"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-transparent via-transparent to-violet-500/10 pointer-events-none" />
-            </div>
+            {[
+              {
+                icon: "🌟",
+                title: "Premium Facilities",
+                description: "State-of-the-art meeting rooms, complimentary refreshments, and comfortable waiting areas.",
+                color: "from-yellow-400 to-orange-500"
+              },
+              {
+                icon: "🔒",
+                title: "Safe & Secure",
+                description: "24/7 security, CCTV surveillance, and secure parking for complete peace of mind.",
+                color: "from-green-400 to-emerald-500"
+              },
+              {
+                icon: "♿",
+                title: "Fully Accessible",
+                description: "Wheelchair accessible, elevator access, and facilities designed for everyone's comfort.",
+                color: "from-blue-400 to-cyan-500"
+              }
+            ].map((feature, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: 0.7 + index * 0.1 }}
+                whileHover={{ y: -5 }}
+                className="text-center p-6 bg-white/70 backdrop-blur-sm rounded-2xl shadow-lg border border-white/50 hover:shadow-xl transition-all duration-300"
+              >
+                <div className={`w-16 h-16 mx-auto mb-4 bg-gradient-to-br ${feature.color} rounded-2xl flex items-center justify-center text-white text-2xl shadow-lg`}>
+                  {feature.icon}
+                </div>
+                <h5 className="text-lg font-bold text-gray-900 mb-3">{feature.title}</h5>
+                <p className="text-base text-gray-600 leading-relaxed">{feature.description}</p>
+              </motion.div>
+            ))}
           </motion.div>
         </div>
       </section>
@@ -567,9 +786,9 @@ export default function ContactPage() {
             transition={{ duration: 0.8 }}
             className="relative"
           >
-            <div className="bg-gradient-to-r from-violet-600 via-purple-600 to-indigo-600 rounded-3xl p-12 md:p-16 text-white shadow-2xl relative overflow-hidden">
+            <div className="bg-white/90 backdrop-blur-md border border-white/30 rounded-3xl p-12 md:p-16 text-gray-900 shadow-2xl relative overflow-hidden">
               {/* Background Effects */}
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,255,255,0.1),transparent_50%),radial-gradient(circle_at_70%_70%,rgba(255,255,255,0.05),transparent_50%)] rounded-3xl" />
+              <div className="absolute inset-0 bg-gradient-to-br from-purple-50/50 via-white/80 to-blue-50/50 rounded-3xl" />
               <motion.div
                 animate={{
                   scale: [1, 1.1, 1],
@@ -580,7 +799,7 @@ export default function ContactPage() {
                   repeat: Infinity,
                   ease: "linear"
                 }}
-                className="absolute top-8 right-8 w-16 h-16 bg-white/10 rounded-full blur-xl"
+                className="absolute top-8 right-8 w-16 h-16 bg-purple-100/30 rounded-full blur-xl"
               />
               <motion.div
                 animate={{
@@ -592,7 +811,7 @@ export default function ContactPage() {
                   repeat: Infinity,
                   ease: "linear"
                 }}
-                className="absolute bottom-8 left-8 w-20 h-20 bg-purple-300/20 rounded-full blur-2xl"
+                className="absolute bottom-8 left-8 w-20 h-20 bg-blue-100/20 rounded-full blur-2xl"
               />
 
               <div className="relative z-10">
@@ -600,7 +819,7 @@ export default function ContactPage() {
                   initial={{ opacity: 0, scale: 0.8 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ delay: 0.2 }}
-                  className="text-4xl md:text-5xl font-bold mb-6"
+                  className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-purple-600 via-purple-700 to-indigo-600 bg-clip-text text-transparent"
                 >
                   Ready to Get Started?
                 </motion.h3>
@@ -609,7 +828,7 @@ export default function ContactPage() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.4 }}
-                  className="text-xl mb-8 opacity-90 max-w-2xl mx-auto"
+                  className="text-xl mb-8 text-gray-600 max-w-2xl mx-auto"
                 >
                   Join thousands of satisfied clients who chose us to bring their visions to life. Your next great project starts with a simple conversation.
                 </motion.p>
@@ -621,9 +840,9 @@ export default function ContactPage() {
                   className="flex flex-wrap justify-center gap-4"
                 >
                   <motion.button
-                    whileHover={{ scale: 1.05, boxShadow: "0 20px 40px rgba(255,255,255,0.2)" }}
+                    whileHover={{ scale: 1.05, boxShadow: "0 20px 40px rgba(147, 51, 234, 0.2)" }}
                     whileTap={{ scale: 0.95 }}
-                    className="bg-white text-violet-600 px-8 py-4 rounded-2xl font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300"
+                    className="bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-8 py-4 rounded-2xl font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300"
                   >
                     Start Your Project
                   </motion.button>
@@ -631,7 +850,7 @@ export default function ContactPage() {
                   <motion.button
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    className="border-2 border-white/50 text-white px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-white/10 transition-all duration-300"
+                    className="border-2 border-purple-600/50 text-purple-600 px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-purple-50 transition-all duration-300"
                   >
                     View Our Work
                   </motion.button>
@@ -641,7 +860,7 @@ export default function ContactPage() {
                   initial={{ opacity: 0 }}
                   animate={{ opacity: 1 }}
                   transition={{ delay: 0.8 }}
-                  className="mt-8 flex flex-wrap justify-center gap-6 text-base opacity-80"
+                  className="mt-8 flex flex-wrap justify-center gap-6 text-base text-gray-600"
                 >
                   {["✅ Free Consultation", "✅ 24/7 Support", "✅ Money-Back Guarantee"].map((item, index) => (
                     <motion.span

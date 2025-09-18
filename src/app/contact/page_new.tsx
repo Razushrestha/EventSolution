@@ -85,7 +85,7 @@ export default function ContactPage() {
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <div className="bg-white rounded-3xl shadow-xl border border-gray-100 p-8 lg:p-12">
+              <div className="bg-white/20 backdrop-blur-lg rounded-3xl shadow-xl border border-white/30 p-8 lg:p-12">
                 <div className="mb-8">
                   <h2 className="text-3xl font-bold text-gray-900 mb-3">Tell Us About Your Event</h2>
                   <p className="text-gray-600">Fill out the form below and we&apos;ll get back to you within 24 hours.</p>
@@ -290,7 +290,7 @@ export default function ContactPage() {
                       transition={{ delay: 0.3 + index * 0.1 }}
                       whileHover={{ scale: 1.02 }}
                     >
-                      <div className="bg-white rounded-2xl p-6 shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300">
+                      <div className="bg-white/30 backdrop-blur-lg rounded-2xl p-6 shadow-lg border border-white/40 hover:shadow-xl transition-all duration-300">
                         <div className="flex items-start space-x-4">
                           <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${item.color} flex items-center justify-center text-white text-xl shadow-lg`}>
                             {item.icon}
@@ -307,7 +307,7 @@ export default function ContactPage() {
 
                 {/* Social Links */}
                 <motion.div
-                  className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-6"
+                  className="bg-white/20 backdrop-blur-lg rounded-2xl p-6 border border-white/30"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -334,7 +334,7 @@ export default function ContactPage() {
 
                 {/* Quick Stats */}
                 <motion.div
-                  className="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-2xl p-6 border border-indigo-100"
+                  className="bg-white/20 backdrop-blur-lg rounded-2xl p-6 border border-white/30"
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}

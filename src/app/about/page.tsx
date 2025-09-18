@@ -504,11 +504,11 @@ export default function AboutPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-r from-red-500 via-purple-500 to-blue-600 text-white relative overflow-hidden">
+      <section className="py-16 bg-white/90 backdrop-blur-md border-y border-gray-200/50 text-gray-900 relative overflow-hidden">
         {/* Animated background elements */}
-        <div className="absolute inset-0">
+        <div className="absolute inset-0 bg-gradient-to-br from-purple-50/50 via-white/80 to-blue-50/50">
           <motion.div
-            className="absolute top-10 left-10 w-32 h-32 bg-white/10 rounded-full blur-xl"
+            className="absolute top-10 left-10 w-32 h-32 bg-purple-100/20 rounded-full blur-xl"
             animate={{
               x: [0, 100, 0],
               y: [0, -50, 0],
@@ -520,7 +520,7 @@ export default function AboutPage() {
             }}
           />
           <motion.div
-            className="absolute bottom-10 right-10 w-24 h-24 bg-white/10 rounded-full blur-xl"
+            className="absolute bottom-10 right-10 w-24 h-24 bg-blue-100/20 rounded-full blur-xl"
             animate={{
               x: [0, -80, 0],
               y: [0, -30, 0],
@@ -533,7 +533,7 @@ export default function AboutPage() {
             }}
           />
           <motion.div
-            className="absolute top-1/2 left-1/3 w-20 h-20 bg-white/5 rounded-full blur-xl"
+            className="absolute top-1/2 left-1/3 w-20 h-20 bg-purple-100/10 rounded-full blur-xl"
             animate={{
               scale: [1, 1.5, 1],
               opacity: [0.3, 0.6, 0.3],
@@ -552,7 +552,7 @@ export default function AboutPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-white to-blue-100 bg-clip-text text-transparent"
+            className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-purple-600 via-purple-700 to-indigo-600 bg-clip-text text-transparent"
           >
             Ready to Create Unforgettable Events?
           </motion.h2>
@@ -561,7 +561,7 @@ export default function AboutPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-xl mb-8 text-white/90 max-w-2xl mx-auto leading-relaxed"
+            className="text-xl mb-8 text-gray-600 max-w-2xl mx-auto leading-relaxed"
           >
             Let&apos;s work together to bring your event vision to life.
           </motion.p>
@@ -572,10 +572,10 @@ export default function AboutPage() {
             transition={{ duration: 0.6, delay: 0.4 }}
             whileHover={{ 
               scale: 1.05,
-              boxShadow: "0 20px 40px rgba(255,255,255,0.2)"
+              boxShadow: "0 20px 40px rgba(147, 51, 234, 0.2)"
             }}
             whileTap={{ scale: 0.95 }}
-            className="bg-white text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-blue-600 px-8 py-4 rounded-xl font-bold text-lg border-2 border-white hover:bg-white/10 hover:text-white hover:border-white/80 transition-all duration-300 shadow-lg backdrop-blur-sm"
+            className="bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all duration-300"
           >
             Contact Us Today
           </motion.button>

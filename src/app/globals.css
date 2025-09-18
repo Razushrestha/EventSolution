@@ -4,14 +4,14 @@
 :root {
   --background: #fff;
   --foreground: #171717;
-  --primary-red: #FF3B30;
-  --primary-blue: #007BFF;
+  --primary-red: #9333ea; /* Changed to purple */
+  --primary-blue: #6366f1; /* Changed to indigo */
   --primary-purple: #9333ea;
   --primary-pink: #ec4899;
-  --accent-gradient: linear-gradient(90deg, var(--primary-red), var(--primary-blue));
+  --accent-gradient: linear-gradient(90deg, var(--primary-purple), var(--primary-blue));
   --purple-pink-gradient: linear-gradient(135deg, var(--primary-purple), var(--primary-pink));
-  --purple-pink-red-gradient: linear-gradient(135deg, var(--primary-purple), var(--primary-pink), var(--primary-red));
-  --brand-gradient-bg: linear-gradient(135deg, rgba(147,51,234,0.1), rgba(236,72,153,0.1), rgba(255,59,48,0.1));
+  --purple-pink-red-gradient: linear-gradient(135deg, var(--primary-purple), var(--primary-pink), var(--primary-blue));
+  --brand-gradient-bg: linear-gradient(135deg, rgba(147,51,234,0.1), rgba(236,72,153,0.1), rgba(99,102,241,0.1));
   --clean-white: #ffffff;
   --muted-overlay: rgba(0,0,0,0.04);
   --content-text: #111827; /* dark gray for body copy */
