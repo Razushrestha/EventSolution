@@ -1,15 +1,26 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+:root {
+  --background: #fff;
+  --foreground: #171717;
+  --primary-red: #FF3B30;
+  --primary-blue: #007BFF;
+  --primary-purple: #9333ea;
+  --primary-pink: #ec4899;
+  --accent-gradient: linear-gradient(90deg, var(--primary-red), var(--primary-blue));
+  --purple-pink-gradient: linear-gradient(135deg, var(--primary-purple), var(--primary-pink));
+  --purple-pink-red-gradient: linear-gradient(135deg, var(--primary-purple), var(--primary-pink), var(--primary-red));
+  --brand-gradient-bg: linear-gradient(135deg, rgba(147,51,234,0.1), rgba(236,72,153,0.1), rgba(255,59,48,0.1));
+  --clean-white: #ffffff;
+  --muted-overlay: rgba(0,0,0,0.04);
+  --content-text: #111827; /* dark gray for body copy */
+  --heading-color: var(--primary-purple);
+  --link-color: var(--primary-purple);
+  --link-hover: var(--primary-pink);
+  --gray-100: #f3f4f6;
+  --gray-800: #1f2937;
+  --font-sans: var(--font-inter);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -21,6 +32,132 @@
 
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--content-text);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+/* Make paragraph text explicitly black on light theme, and use the foreground variable in dark mode */
+p {
+  color: #000000;
+}
+
+/* Theme helper classes */
+.bg-clean-white {
+  background-color: var(--clean-white) !important;
+}
+
+.accent-gradient {
+  background: var(--accent-gradient);
+}
+
+/* Gradient text helper for headings/titles */
+.accent-gradient-text {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* New unified brand gradient text */
+.brand-gradient-text {
+  background: var(--purple-pink-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Brand gradient backgrounds */
+.brand-gradient {
+  background: var(--purple-pink-gradient);
+}
+
+.brand-gradient-extended {
+  background: var(--purple-pink-red-gradient);
+}
+
+/* Modern glassmorphism and 3D effects */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.shadow-3xl {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 40px rgba(59, 130, 246, 0.1);
+}
+
+/* Smooth animations for modern UX */
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 20px rgba(59, 130, 246, 0.2); }
+  to { box-shadow: 0 0 30px rgba(59, 130, 246, 0.4); }
+}
+
+/* Hide scrollbar for carousel */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.bg-accent-subtle {
+  background: linear-gradient(0deg, rgba(255,59,48,0.04), rgba(0,123,255,0.02));
+}
+
+.text-accent-red {
+  color: var(--primary-red) !important;
+}
+.text-accent-blue {
+  color: var(--primary-blue) !important;
+}
+
+/* Typography defaults */
+/* Heading color rules: h1/h2 = primary blue, h3/h4 = primary red, h5+ inherit heading color */
+h1, h2 {
+  color: var(--primary-blue);
+  /* sensible fallback for environments without CSS variables */
+  color: color-mix(in srgb, var(--primary-blue) 100%, #007BFF 0%);
+}
+
+h3, h4 {
+  color: var(--primary-red);
+  color: color-mix(in srgb, var(--primary-red) 100%, #FF3B30 0%);
+}
+
+h5, h6 {
+  color: var(--heading-color);
+}
+
+/* Responsive sizes for headings (small defaults, Tailwind utilities will still override when used) */
+h1 { font-size: 2.25rem; }
+@media (min-width: 640px) { h1 { font-size: 3rem; } }
+h2 { font-size: 1.5rem; }
+@media (min-width: 640px) { h2 { font-size: 1.875rem; } }
+
+a {
+  color: var(--link-color);
+  text-decoration: underline;
+}
+
+a:hover, a:focus {
+  color: var(--link-hover);
+}
+
+.ring-accent-blue:focus-visible {
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.12);
 }

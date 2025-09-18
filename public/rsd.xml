@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rsd version="1.0" xmlns="http://archipelago.phrasewise.com/rsd">
+  <service>
+    <engineName>Event Solutions CMS</engineName>
+    <engineLink>https://eventsolutions.com.np</engineLink>
+    <homePageLink>https://eventsolutions.com.np</homePageLink>
+    <apis>
+      <api name="WordPress" blogID="1" preferred="true" apiLink="https://eventsolutions.com.np/xmlrpc.php" />
+      <api name="Movable Type" blogID="1" preferred="false" apiLink="https://eventsolutions.com.np/mt/mt-xmlrpc.cgi" />
+      <api name="MetaWeblog" blogID="1" preferred="false" apiLink="https://eventsolutions.com.np/xmlrpc.php" />
+      <api name="Blogger" blogID="1" preferred="false" apiLink="https://eventsolutions.com.np/xmlrpc.php" />
+      <api name="pingback" blogID="" preferred="false" apiLink="https://eventsolutions.com.np/xmlrpc.php" />
+    </apis>
+    <settings>
+      <docs>https://eventsolutions.com.np/api/docs</docs>
+      <notes>Event Solutions API for content management and event data</notes>
+    </settings>
+  </service>
+</rsd>

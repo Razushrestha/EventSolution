@@ -1,0 +1,264 @@
+# Robots.txt for Event Solutions - Best Event Management Company in Nepal
+# This file tells search engines how to crawl our website
+
+# Allow all web crawlers to access all content
+User-agent: *
+Allow: /
+
+# Specific instructions for major search engines
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 2
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 2
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 2
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+# Block common directories that don't need indexing
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /tmp/
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /yarn.lock
+Disallow: /.env*
+Disallow: /tsconfig.json
+Disallow: /next.config.js
+Disallow: /tailwind.config.js
+Disallow: /postcss.config.js
+
+# Block duplicate content and development files
+Disallow: /*?*
+Disallow: /*&*
+Disallow: /search?*
+
+# Block development and testing URLs  
+Disallow: /api/
+Disallow: /_next/static/chunks/
+Disallow: /admin/
+Disallow: /test/
+Disallow: /dev/
+Disallow: /staging/
+
+# Allow important static files and directories
+Allow: /favicon.ico
+Allow: /robots.txt
+Allow: /sitemap.xml
+Allow: /_next/static/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.webp$
+Allow: /*.svg$
+Allow: /*.ico$
+
+# Block bad bots and scrapers (cleaned up duplicates)
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+# Block email harvesters and scrapers
+User-agent: EmailCollector
+Disallow: /
+
+User-agent: EmailSiphon  
+Disallow: /
+
+User-agent: WebBandit
+Disallow: /
+
+User-agent: EmailWolf
+Disallow: /
+
+User-agent: ExtractorPro
+Disallow: /
+
+User-agent: CopyRightCheck
+Disallow: /
+
+User-agent: WebStripper
+Disallow: /
+
+User-agent: WebSauger
+Disallow: /
+
+User-agent: WebWhacker
+Disallow: /
+
+User-agent: WebReaper
+Disallow: /
+
+User-agent: WebLeacher
+Disallow: /
+
+User-agent: WebCopier
+Disallow: /
+
+User-agent: Offline Explorer
+Disallow: /
+
+User-agent: HTTrack
+Disallow: /
+
+User-agent: Microsoft.URL.Control
+Disallow: /
+
+User-agent: Xenu
+Disallow: /
+
+User-agent: larbin
+Disallow: /
+
+User-agent: libwww
+Disallow: /
+
+User-agent: ZyBORG
+Disallow: /
+
+User-agent: Download Ninja
+Disallow: /
+
+# Allow good research bots with restrictions
+User-agent: ia_archiver
+Crawl-delay: 86400
+
+User-agent: Wayback
+Crawl-delay: 86400
+
+User-agent: archive.org_bot
+Crawl-delay: 86400
+
+# Sitemap location - helps search engines find your sitemap
+Sitemap: https://eventsolutions.com.np/sitemap.xml
+Sitemap: https://eventsolutions.com.np/blog/rss.xml
+Sitemap: https://eventsolutions.com.np/events/rss.xml
+
+# Host directive  
+Host: https://eventsolutions.com.np
+
+# Crawl delay for general bots (in seconds)
+# This prevents overwhelming your server
+Crawl-delay: 1
+
+# Allow RSS feeds for content syndication
+Allow: /feed
+Allow: /rss
+Allow: /atom.xml
+Allow: /rss.xml
+
+# Important pages for event management business
+Allow: /about
+Allow: /services
+Allow: /contact
+Allow: /gallery
+Allow: /events
+Allow: /blog
+Allow: /testimonials
+Allow: /pricing
+Allow: /portfolio
+
+# Location-specific pages for Nepal SEO
+Allow: /kathmandu
+Allow: /nepal
+Allow: /locations
+Allow: /service-areas
+
+# Event type specific pages
+Allow: /weddings
+Allow: /corporate-events
+Allow: /birthday-parties
+Allow: /celebrations
+Allow: /conferences
+
+# Block common WordPress and CMS paths (even though this is Next.js)
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/plugins/
+Disallow: /wp-content/cache/
+Disallow: /wp-content/themes/
+Disallow: /trackback/
+Disallow: /feed/
+Disallow: /comments/
+Disallow: /category/*/*
+Disallow: */trackback/
+Disallow: */feed/
+Disallow: */comments/
+Disallow: /*?*sort=
+Disallow: /*?*order=
+Disallow: /*?*filter=
+
+# SEO-friendly event management specific directives
+# These help search engines understand your content structure
+
+# Allow structured data and schema markup files
+Allow: /structured-data/
+Allow: /schema/
+Allow: /*.json$
+
+# Block development and testing URLs
+Disallow: /test/
+Disallow: /dev/
+Disallow: /staging/
+Disallow: /beta/
+Disallow: /demo/
+
+# Allow social media sharing images
+Allow: /og-images/
+Allow: /social-images/
+Allow: /share-images/
+
+# End of robots.txt
+# Last updated: 2025
+# Contact: Event Solutions Nepal - Best Event Management Company

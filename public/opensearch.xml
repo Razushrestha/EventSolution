@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"
+                       xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>Event Solutions</ShortName>
+  <Description>Search Event Solutions - Nepal's Best Event Management Company</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  <Image width="16" height="16" type="image/x-icon">https://eventsolutions.com.np/favicon.ico</Image>
+  <Image width="64" height="64" type="image/png">https://eventsolutions.com.np/icon-64.png</Image>
+  <Url type="text/html" method="get" template="https://eventsolutions.com.np/search?q={searchTerms}&amp;type=web"/>
+  <Url type="application/x-suggestions+json" method="get" template="https://eventsolutions.com.np/api/suggestions?q={searchTerms}"/>
+  <Url type="application/rss+xml" method="get" template="https://eventsolutions.com.np/search/rss?q={searchTerms}"/>
+  <Url type="application/atom+xml" method="get" template="https://eventsolutions.com.np/search/atom?q={searchTerms}"/>
+  <Query role="example" searchTerms="wedding planning" />
+  <Query role="example" searchTerms="corporate events" />
+  <Query role="example" searchTerms="birthday party planning" />
+  <Developer>Event Solutions Team</Developer>
+  <Contact>info@eventsolutions.com.np</Contact>
+  <Attribution>
+    Search Event Solutions © 2025 Event Solutions. Data © Event Solutions.
+  </Attribution>
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  <Language>en-us</Language>
+  <Language>ne-np</Language>
+  <Tags>events wedding corporate birthday party planning nepal kathmandu</Tags>
+  <LongName>Event Solutions - Nepal Event Management Search</LongName>
+  <moz:SearchForm>https://eventsolutions.com.np/search</moz:SearchForm>
+  <moz:UpdateUrl>https://eventsolutions.com.np/opensearch.xml</moz:UpdateUrl>
+  <moz:UpdateInterval>7</moz:UpdateInterval>
+  <moz:IconUpdateUrl>https://eventsolutions.com.np/favicon.ico</moz:IconUpdateUrl>
+</OpenSearchDescription>

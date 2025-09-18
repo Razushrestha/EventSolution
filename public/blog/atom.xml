@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:georss="http://www.georss.org/georss"
+      xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+      xmlns:media="http://search.yahoo.com/mrss/">
+  
+  <title>Event Solutions Blog - Nepal Event Management Insights</title>
+  <subtitle>Latest insights, tips, and trends in event management from Nepal's leading event planning company</subtitle>
+  <link href="https://eventsolutions.com.np/blog/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://eventsolutions.com.np/blog" rel="alternate" type="text/html"/>
+  <id>https://eventsolutions.com.np/blog</id>
+  <updated>2025-09-17T12:00:00+05:45</updated>
+  <rights>© 2025 Event Solutions. All rights reserved.</rights>
+  <generator uri="https://eventsolutions.com.np" version="1.0">Event Solutions CMS</generator>
+  <logo>https://eventsolutions.com.np/atom-logo.png</logo>
+  <icon>https://eventsolutions.com.np/favicon.ico</icon>
+  
+  <author>
+    <name>Event Solutions Team</name>
+    <email>info@eventsolutions.com.np</email>
+    <uri>https://eventsolutions.com.np/about</uri>
+  </author>
+  
+  <category term="event-management" scheme="https://eventsolutions.com.np/categories" label="Event Management"/>
+  <category term="wedding-planning" scheme="https://eventsolutions.com.np/categories" label="Wedding Planning"/>
+  <category term="corporate-events" scheme="https://eventsolutions.com.np/categories" label="Corporate Events"/>
+  <category term="party-planning" scheme="https://eventsolutions.com.np/categories" label="Party Planning"/>
+  
+  <georss:point>27.7172 85.3240</georss:point>
+  <geo:lat>27.7172</geo:lat>
+  <geo:long>85.3240</geo:long>
+
+  <!-- Sample Blog Post Entries -->
+  <entry>
+    <title>10 Essential Tips for Planning the Perfect Wedding in Nepal</title>
+    <id>https://eventsolutions.com.np/blog/perfect-wedding-planning-tips-nepal</id>
+    <link href="https://eventsolutions.com.np/blog/perfect-wedding-planning-tips-nepal" rel="alternate" type="text/html"/>
+    <published>2025-09-16T10:30:00+05:45</published>
+    <updated>2025-09-16T10:30:00+05:45</updated>
+    
+    <author>
+      <name>Event Solutions Team</name>
+      <email>info@eventsolutions.com.np</email>
+    </author>
+    
+    <category term="wedding-planning" scheme="https://eventsolutions.com.np/categories" label="Wedding Planning"/>
+    <category term="nepal-weddings" scheme="https://eventsolutions.com.np/tags" label="Nepal Weddings"/>
+    
+    <summary type="text">Planning a wedding in Nepal? Our expert wedding planners share 10 essential tips to make your special day unforgettable. From venue selection to traditional customs, we cover everything you need to know.</summary>
+    
+    <content type="html"><![CDATA[
+      <p>Planning the perfect wedding in Nepal requires careful consideration of cultural traditions, seasonal factors, and modern preferences. Our team of expert wedding planners has compiled these essential tips to help make your special day truly unforgettable.</p>
+      
+      <h2>1. Choose the Right Season</h2>
+      <p>Nepal's diverse climate means timing is crucial for outdoor celebrations...</p>
+      
+      <h2>2. Respect Traditional Customs</h2>
+      <p>Incorporating traditional Nepali wedding customs adds meaning and cultural significance...</p>
+      
+      <h2>3. Select the Perfect Venue</h2>
+      <p>From heritage hotels to mountain resorts, Nepal offers stunning wedding venues...</p>
+      
+      <!-- More content would continue here -->
+    ]]></content>
+    
+    <media:content url="https://eventsolutions.com.np/images/wedding-tips-featured.jpg" type="image/jpeg" medium="image">
+      <media:title>Perfect Wedding Planning Tips</media:title>
+      <media:description>Essential tips for planning weddings in Nepal</media:description>
+      <media:thumbnail url="https://eventsolutions.com.np/images/wedding-tips-thumb.jpg" width="150" height="150"/>
+    </media:content>
+  </entry>
+
+  <entry>
+    <title>Corporate Event Trends 2025: What's Hot in Business Events</title>
+    <id>https://eventsolutions.com.np/blog/corporate-event-trends-2025</id>
+    <link href="https://eventsolutions.com.np/blog/corporate-event-trends-2025" rel="alternate" type="text/html"/>
+    <published>2025-09-13T14:15:00+05:45</published>
+    <updated>2025-09-13T14:15:00+05:45</updated>
+    
+    <author>
+      <name>Event Solutions Team</name>
+      <email>info@eventsolutions.com.np</email>
+    </author>
+    
+    <category term="corporate-events" scheme="https://eventsolutions.com.np/categories" label="Corporate Events"/>
+    <category term="event-trends" scheme="https://eventsolutions.com.np/tags" label="Event Trends"/>
+    
+    <summary type="text">Discover the latest trends in corporate event planning for 2025. From hybrid events to sustainable practices, learn what's driving the business event industry forward.</summary>
+    
+    <content type="html"><![CDATA[
+      <p>The corporate event landscape continues to evolve with new technologies and changing business needs. As we move through 2025, several key trends are shaping how companies approach their business events and corporate gatherings.</p>
+      
+      <h2>Hybrid Event Experiences</h2>
+      <p>The blend of in-person and virtual attendance options has become standard...</p>
+      
+      <h2>Sustainability Focus</h2>
+      <p>Environmental consciousness is driving major changes in corporate event planning...</p>
+      
+      <!-- More content would continue here -->
+    ]]></content>
+    
+    <media:content url="https://eventsolutions.com.np/images/corporate-trends-featured.jpg" type="image/jpeg" medium="image">
+      <media:title>Corporate Event Trends 2025</media:title>
+      <media:description>Latest trends in business event planning</media:description>
+      <media:thumbnail url="https://eventsolutions.com.np/images/corporate-trends-thumb.jpg" width="150" height="150"/>
+    </media:content>
+  </entry>
+
+  <entry>
+    <title>Birthday Party Planning Checklist: Create Memorable Celebrations</title>
+    <id>https://eventsolutions.com.np/blog/birthday-party-planning-checklist</id>
+    <link href="https://eventsolutions.com.np/blog/birthday-party-planning-checklist" rel="alternate" type="text/html"/>
+    <published>2025-09-11T11:45:00+05:45</published>
+    <updated>2025-09-11T11:45:00+05:45</updated>
+    
+    <author>
+      <name>Event Solutions Team</name>
+      <email>info@eventsolutions.com.np</email>
+    </author>
+    
+    <category term="party-planning" scheme="https://eventsolutions.com.np/categories" label="Party Planning"/>
+    <category term="birthday-parties" scheme="https://eventsolutions.com.np/tags" label="Birthday Parties"/>
+    
+    <summary type="text">Make every birthday special with our comprehensive planning checklist. From kids' parties to milestone celebrations, ensure no detail is forgotten.</summary>
+    
+    <content type="html"><![CDATA[
+      <p>Planning a memorable birthday party involves careful attention to details that matter most to the celebrant. Whether you're organizing a child's themed party or an adult's milestone celebration, our comprehensive checklist ensures nothing is overlooked.</p>
+      
+      <h2>Planning Timeline</h2>
+      <p>Start planning 4-6 weeks in advance for best results...</p>
+      
+      <h2>Essential Elements</h2>
+      <ul>
+        <li>Venue selection and booking</li>
+        <li>Guest list and invitations</li>
+        <li>Theme and decorations</li>
+        <li>Catering and cake</li>
+        <li>Entertainment and activities</li>
+      </ul>
+      
+      <!-- More content would continue here -->
+    ]]></content>
+    
+    <media:content url="https://eventsolutions.com.np/images/birthday-checklist-featured.jpg" type="image/jpeg" medium="image">
+      <media:title>Birthday Party Planning Checklist</media:title>
+      <media:description>Complete guide to birthday party planning</media:description>
+      <media:thumbnail url="https://eventsolutions.com.np/images/birthday-checklist-thumb.jpg" width="150" height="150"/>
+    </media:content>
+  </entry>
+
+</feed>

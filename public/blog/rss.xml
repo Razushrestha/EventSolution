@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" 
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+     xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+     xmlns:georss="http://www.georss.org/georss"
+     xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#">
+
+  <channel>
+    <title>Event Solutions Blog - Nepal Event Management Insights</title>
+    <atom:link href="https://eventsolutions.com.np/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <link>https://eventsolutions.com.np/blog</link>
+    <description>Latest insights, tips, and trends in event management from Nepal's leading event planning company. Get expert advice on weddings, corporate events, and special celebrations.</description>
+    <lastBuildDate>Tue, 17 Sep 2025 12:00:00 +0545</lastBuildDate>
+    <language>en-US</language>
+    <sy:updatePeriod>daily</sy:updatePeriod>
+    <sy:updateFrequency>1</sy:updateFrequency>
+    <generator>Event Solutions CMS</generator>
+    <managingEditor>info@eventsolutions.com.np (Event Solutions Team)</managingEditor>
+    <webMaster>webmaster@eventsolutions.com.np (Web Master)</webMaster>
+    <copyright>© 2025 Event Solutions. All rights reserved.</copyright>
+    <category domain="https://eventsolutions.com.np/category/event-management">Event Management</category>
+    <category domain="https://eventsolutions.com.np/category/wedding-planning">Wedding Planning</category>
+    <category domain="https://eventsolutions.com.np/category/corporate-events">Corporate Events</category>
+    <category domain="https://eventsolutions.com.np/category/party-planning">Party Planning</category>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <cloud domain="eventsolutions.com.np" port="80" path="/rpc/rss-cloud" registerProcedure="xmlStorageSystem.rssPleaseNotify" protocol="xml-rpc" />
+    <ttl>60</ttl>
+    <image>
+      <url>https://eventsolutions.com.np/rss-logo.png</url>
+      <title>Event Solutions Blog</title>
+      <link>https://eventsolutions.com.np/blog</link>
+      <width>144</width>
+      <height>144</height>
+      <description>Event Solutions - Nepal's Premier Event Management Company</description>
+    </image>
+    <rating>(PICS-1.1 "http://www.classify.org/safesurf/" 1 r (SS~~000 1))</rating>
+    <skipHours>
+      <hour>0</hour>
+      <hour>1</hour>
+      <hour>2</hour>
+      <hour>3</hour>
+      <hour>4</hour>
+      <hour>5</hour>
+    </skipHours>
+    <skipDays>
+      <day>Sunday</day>
+    </skipDays>
+    <georss:point>27.7172 85.3240</georss:point>
+    <geo:lat>27.7172</geo:lat>
+    <geo:long>85.3240</geo:long>
+
+    <!-- Sample Blog Post Items -->
+    <item>
+      <title>10 Essential Tips for Planning the Perfect Wedding in Nepal</title>
+      <link>https://eventsolutions.com.np/blog/perfect-wedding-planning-tips-nepal</link>
+      <description><![CDATA[Planning a wedding in Nepal? Our expert wedding planners share 10 essential tips to make your special day unforgettable. From venue selection to traditional customs, we cover everything you need to know.]]></description>
+      <content:encoded><![CDATA[<p>Planning the perfect wedding in Nepal requires careful consideration of cultural traditions, seasonal factors, and modern preferences...</p>]]></content:encoded>
+      <pubDate>Mon, 16 Sep 2025 10:30:00 +0545</pubDate>
+      <guid isPermaLink="true">https://eventsolutions.com.np/blog/perfect-wedding-planning-tips-nepal</guid>
+      <author>info@eventsolutions.com.np (Event Solutions Team)</author>
+      <category domain="https://eventsolutions.com.np/category/wedding-planning">Wedding Planning</category>
+      <category domain="https://eventsolutions.com.np/tag/nepal-weddings">Nepal Weddings</category>
+      <comments>https://eventsolutions.com.np/blog/perfect-wedding-planning-tips-nepal#comments</comments>
+      <slash:comments>0</slash:comments>
+      <enclosure url="https://eventsolutions.com.np/podcast/wedding-tips.mp3" length="15728640" type="audio/mpeg" />
+    </item>
+
+    <item>
+      <title>Corporate Event Trends 2025: What's Hot in Business Events</title>
+      <link>https://eventsolutions.com.np/blog/corporate-event-trends-2025</link>
+      <description><![CDATA[Discover the latest trends in corporate event planning for 2025. From hybrid events to sustainable practices, learn what's driving the business event industry forward.]]></description>
+      <content:encoded><![CDATA[<p>The corporate event landscape continues to evolve with new technologies and changing business needs...</p>]]></content:encoded>
+      <pubDate>Fri, 13 Sep 2025 14:15:00 +0545</pubDate>
+      <guid isPermaLink="true">https://eventsolutions.com.np/blog/corporate-event-trends-2025</guid>
+      <author>info@eventsolutions.com.np (Event Solutions Team)</author>
+      <category domain="https://eventsolutions.com.np/category/corporate-events">Corporate Events</category>
+      <category domain="https://eventsolutions.com.np/tag/event-trends">Event Trends</category>
+      <comments>https://eventsolutions.com.np/blog/corporate-event-trends-2025#comments</comments>
+      <slash:comments>0</slash:comments>
+    </item>
+
+    <item>
+      <title>Birthday Party Planning Checklist: Create Memorable Celebrations</title>
+      <link>https://eventsolutions.com.np/blog/birthday-party-planning-checklist</link>
+      <description><![CDATA[Make every birthday special with our comprehensive planning checklist. From kids' parties to milestone celebrations, ensure no detail is forgotten.]]></description>
+      <content:encoded><![CDATA[<p>Planning a memorable birthday party involves careful attention to details that matter most to the celebrant...</p>]]></content:encoded>
+      <pubDate>Wed, 11 Sep 2025 11:45:00 +0545</pubDate>
+      <guid isPermaLink="true">https://eventsolutions.com.np/blog/birthday-party-planning-checklist</guid>
+      <author>info@eventsolutions.com.np (Event Solutions Team)</author>
+      <category domain="https://eventsolutions.com.np/category/party-planning">Party Planning</category>
+      <category domain="https://eventsolutions.com.np/tag/birthday-parties">Birthday Parties</category>
+      <comments>https://eventsolutions.com.np/blog/birthday-party-planning-checklist#comments</comments>
+      <slash:comments>0</slash:comments>
+    </item>
+
+  </channel>
+</rss>

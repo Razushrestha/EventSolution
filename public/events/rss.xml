@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" 
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+     xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+     xmlns:georss="http://www.georss.org/georss"
+     xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+     xmlns:event="http://purl.org/rss/1.0/modules/event/">
+
+  <channel>
+    <title>Event Solutions - Latest Events in Nepal</title>
+    <atom:link href="https://eventsolutions.com.np/events/rss.xml" rel="self" type="application/rss+xml" />
+    <link>https://eventsolutions.com.np/events</link>
+    <description>Stay updated with the latest events organized by Event Solutions across Nepal. From weddings to corporate gatherings, discover upcoming and recent events.</description>
+    <lastBuildDate>Tue, 17 Sep 2025 15:30:00 +0545</lastBuildDate>
+    <language>en-US</language>
+    <sy:updatePeriod>daily</sy:updatePeriod>
+    <sy:updateFrequency>2</sy:updateFrequency>
+    <generator>Event Solutions CMS</generator>
+    <managingEditor>events@eventsolutions.com.np (Events Team)</managingEditor>
+    <webMaster>webmaster@eventsolutions.com.np (Web Master)</webMaster>
+    <copyright>© 2025 Event Solutions. All rights reserved.</copyright>
+    <category domain="https://eventsolutions.com.np/events/weddings">Wedding Events</category>
+    <category domain="https://eventsolutions.com.np/events/corporate">Corporate Events</category>
+    <category domain="https://eventsolutions.com.np/events/birthdays">Birthday Events</category>
+    <category domain="https://eventsolutions.com.np/events/baby-showers">Baby Shower Events</category>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <ttl>30</ttl>
+    <image>
+      <url>https://eventsolutions.com.np/events-rss-logo.png</url>
+      <title>Event Solutions Events</title>
+      <link>https://eventsolutions.com.np/events</link>
+      <width>144</width>
+      <height>144</height>
+      <description>Latest Events by Event Solutions Nepal</description>
+    </image>
+    <georss:point>27.7172 85.3240</georss:point>
+    <geo:lat>27.7172</geo:lat>
+    <geo:long>85.3240</geo:long>
+
+    <!-- Sample Event Items -->
+    <item>
+      <title>Elegant Garden Wedding at Hotel Yak &amp; Yeti, Kathmandu</title>
+      <link>https://eventsolutions.com.np/events/garden-wedding-yak-yeti-kathmandu</link>
+      <description><![CDATA[A stunning garden wedding celebration at Hotel Yak & Yeti featuring traditional Nepali customs blended with modern elegance. Complete event management by Event Solutions.]]></description>
+      <content:encoded><![CDATA[<p>This beautiful garden wedding showcased the perfect blend of traditional Nepali wedding customs with contemporary elegance...</p>]]></content:encoded>
+      <pubDate>Sun, 15 Sep 2025 16:00:00 +0545</pubDate>
+      <guid isPermaLink="true">https://eventsolutions.com.np/events/garden-wedding-yak-yeti-kathmandu</guid>
+      <author>events@eventsolutions.com.np (Events Team)</author>
+      <category domain="https://eventsolutions.com.np/events/weddings">Wedding Events</category>
+      <category domain="https://eventsolutions.com.np/events/locations/kathmandu">Kathmandu Events</category>
+      <event:type>Wedding</event:type>
+      <event:location>Hotel Yak &amp; Yeti, Kathmandu</event:location>
+      <event:startdate>2025-09-15T10:00:00+05:45</event:startdate>
+      <event:enddate>2025-09-15T22:00:00+05:45</event:enddate>
+      <enclosure url="https://eventsolutions.com.np/events/gallery/garden-wedding-gallery.pdf" length="5242880" type="application/pdf" />
+    </item>
+
+    <item>
+      <title>Annual Corporate Retreat - Pokhara Lakeside Resort</title>
+      <link>https://eventsolutions.com.np/events/corporate-retreat-pokhara-lakeside</link>
+      <description><![CDATA[Successfully organized 3-day corporate retreat for 150 executives at Pokhara Lakeside Resort. Team building activities, professional networking, and strategic planning sessions.]]></description>
+      <content:encoded><![CDATA[<p>A comprehensive corporate retreat designed to strengthen team bonds and align strategic objectives...</p>]]></content:encoded>
+      <pubDate>Thu, 12 Sep 2025 09:30:00 +0545</pubDate>
+      <guid isPermaLink="true">https://eventsolutions.com.np/events/corporate-retreat-pokhara-lakeside</guid>
+      <author>events@eventsolutions.com.np (Events Team)</author>
+      <category domain="https://eventsolutions.com.np/events/corporate">Corporate Events</category>
+      <category domain="https://eventsolutions.com.np/events/locations/pokhara">Pokhara Events</category>
+      <event:type>Corporate Retreat</event:type>
+      <event:location>Pokhara Lakeside Resort</event:location>
+      <event:startdate>2025-09-10T08:00:00+05:45</event:startdate>
+      <event:enddate>2025-09-12T18:00:00+05:45</event:enddate>
+    </item>
+
+    <item>
+      <title>Princess-Themed 5th Birthday Celebration in Lalitpur</title>
+      <link>https://eventsolutions.com.np/events/princess-birthday-lalitpur</link>
+      <description><![CDATA[Magical princess-themed birthday party for a 5-year-old with custom decorations, entertainment, and catering. A dream celebration that brought fairy tales to life.]]></description>
+      <content:encoded><![CDATA[<p>Creating magical moments for children's birthdays requires attention to detail and understanding what brings joy...</p>]]></content:encoded>
+      <pubDate>Sat, 07 Sep 2025 14:00:00 +0545</pubDate>
+      <guid isPermaLink="true">https://eventsolutions.com.np/events/princess-birthday-lalitpur</guid>
+      <author>events@eventsolutions.com.np (Events Team)</author>
+      <category domain="https://eventsolutions.com.np/events/birthdays">Birthday Events</category>
+      <category domain="https://eventsolutions.com.np/events/locations/lalitpur">Lalitpur Events</category>
+      <event:type>Birthday Party</event:type>
+      <event:location>Private Venue, Lalitpur</event:location>
+      <event:startdate>2025-09-07T14:00:00+05:45</event:startdate>
+      <event:enddate>2025-09-07T18:00:00+05:45</event:enddate>
+    </item>
+
+    <item>
+      <title>Elegant Baby Shower Celebration in Bhaktapur</title>
+      <link>https://eventsolutions.com.np/events/elegant-baby-shower-bhaktapur</link>
+      <description><![CDATA[Beautiful baby shower celebration with traditional Nepali elements and modern styling. Complete event coordination including catering, decoration, and entertainment.]]></description>
+      <content:encoded><![CDATA[<p>Baby showers are special occasions that celebrate new life and bring families together...</p>]]></content:encoded>
+      <pubDate>Wed, 04 Sep 2025 15:30:00 +0545</pubDate>
+      <guid isPermaLink="true">https://eventsolutions.com.np/events/elegant-baby-shower-bhaktapur</guid>
+      <author>events@eventsolutions.com.np (Events Team)</author>
+      <category domain="https://eventsolutions.com.np/events/baby-showers">Baby Shower Events</category>
+      <category domain="https://eventsolutions.com.np/events/locations/bhaktapur">Bhaktapur Events</category>
+      <event:type>Baby Shower</event:type>
+      <event:location>Heritage Venue, Bhaktapur</event:location>
+      <event:startdate>2025-09-04T15:00:00+05:45</event:startdate>
+      <event:enddate>2025-09-04T19:00:00+05:45</event:enddate>
+    </item>
+
+  </channel>
+</rss>
